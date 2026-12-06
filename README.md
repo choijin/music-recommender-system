@@ -1,6 +1,6 @@
 # Music Recommender System
 
-Click [HERE](https://github.com/choijin/Music_Recommender_System) to see the full and detailed script
+Click [HERE](https://github.com/choijin/music-recommender-system) to see the full and detailed script
 
 ## Table of Contents
 - [Project Overview](#project-overview)
